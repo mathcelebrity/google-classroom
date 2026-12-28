@@ -54,4 +54,8 @@ Sharing the link gives MathCelebrity no access to your Google Classroom, includi
 - [Changelog](CHANGELOG.md)
 - Questions: [contact MathCelebrity](https://www.mathcelebrity.com/contact.php)
 
+## License
+
+[MIT](LICENSE)
+
 Google Classroom is a trademark of Google LLC. This project is not made or endorsed by Google.
